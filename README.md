@@ -11,7 +11,7 @@ If you prefer not to download a precompiled executable, you can build Dirspector
 - .NET SDK (version required by the project).
 **Build a self-contained Windows x64 executable:**
 Clone the repository:
-git clone https://github.com/YOUR-USERNAME/Dirspector.git
+git clone https://github.com/stackghost007/Dirspector.git
 cd Dirspector
 
 Publish as a single-file executable:
